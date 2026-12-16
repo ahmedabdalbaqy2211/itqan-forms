@@ -1,0 +1,791 @@
+{
+  "note": "بيانات المليجي الحقيقية. الحقول الفاضية \"\" أو null = مفيش مصدر في التطبيق، بتتاخد من المستخدم وقت التوليد.",
+  "forms": {
+    "01-quote": {
+      "doc_no": "QT-0612-01",
+      "date": "06/12/2026",
+      "client_name": "الدكتور أحمد المليجي",
+      "project": "الدور العلوي والأرضي",
+      "items": [
+        {
+          "section": "علوي",
+          "item": "الصالة – بيت النور (فلات)",
+          "unit": "متر",
+          "qty": 20.1,
+          "unit_price": 200.0,
+          "total": 4020.0
+        },
+        {
+          "section": "علوي",
+          "item": "الفلات",
+          "unit": "متر",
+          "qty": 23.95,
+          "unit_price": 450.0,
+          "total": 10777.5
+        },
+        {
+          "section": "علوي",
+          "item": "الغرفة",
+          "unit": "متر",
+          "qty": 25.4,
+          "unit_price": 300.0,
+          "total": 7620.0
+        },
+        {
+          "section": "علوي",
+          "item": "المطبخ",
+          "unit": "متر",
+          "qty": 15.0,
+          "unit_price": 550.0,
+          "total": 8250.0
+        },
+        {
+          "section": "علوي",
+          "item": "الحمام الأول",
+          "unit": "متر",
+          "qty": 2.55,
+          "unit_price": 550.0,
+          "total": 1402.5
+        },
+        {
+          "section": "علوي",
+          "item": "الحمام الثاني",
+          "unit": "متر",
+          "qty": 5.52,
+          "unit_price": 550.0,
+          "total": 3036.0
+        },
+        {
+          "section": "علوي",
+          "item": "الطرقة",
+          "unit": "متر",
+          "qty": 1.57,
+          "unit_price": 550.0,
+          "total": 863.5
+        },
+        {
+          "section": "أرضي",
+          "item": "الصالة",
+          "unit": "متر",
+          "qty": 21.3,
+          "unit_price": 200.0,
+          "total": 4260.0
+        },
+        {
+          "section": "أرضي",
+          "item": "المساحة الرئيسية",
+          "unit": "متر",
+          "qty": 26.0,
+          "unit_price": 450.0,
+          "total": 11700.0
+        },
+        {
+          "section": "أرضي",
+          "item": "المدخل",
+          "unit": "متر",
+          "qty": 12.7,
+          "unit_price": 340.0,
+          "total": 4318.0
+        },
+        {
+          "section": "أرضي",
+          "item": "تكملة المدخل",
+          "unit": "متر",
+          "qty": 1.4,
+          "unit_price": 450.0,
+          "total": 630.0
+        },
+        {
+          "section": "أرضي",
+          "item": "الطرفة",
+          "unit": "متر",
+          "qty": 1.53,
+          "unit_price": 450.0,
+          "total": 688.5
+        },
+        {
+          "section": "إكسسوار",
+          "item": "ماجنتيك تراك",
+          "unit": "عود",
+          "qty": 8.0,
+          "unit_price": 600.0,
+          "total": 4800.0
+        },
+        {
+          "section": "إكسسوار",
+          "item": "ليد",
+          "unit": "متر",
+          "qty": 6.0,
+          "unit_price": 100.0,
+          "total": 600.0
+        }
+      ],
+      "total": 62966
+    },
+    "02-project": {
+      "doc_no": "PS-0612-02",
+      "date": "06/12/2026",
+      "client_name": "الدكتور أحمد المليجي",
+      "project": "الدور العلوي والأرضي",
+      "start_date": "16/06/2026",
+      "target_date": "01/10/2026",
+      "items": [
+        {
+          "section": "علوي",
+          "item": "الصالة – بيت النور (فلات)",
+          "unit": "متر",
+          "qty": 20.1,
+          "unit_price": 200.0,
+          "total": 4020.0
+        },
+        {
+          "section": "علوي",
+          "item": "الفلات",
+          "unit": "متر",
+          "qty": 23.95,
+          "unit_price": 450.0,
+          "total": 10777.5
+        },
+        {
+          "section": "علوي",
+          "item": "الغرفة",
+          "unit": "متر",
+          "qty": 25.4,
+          "unit_price": 300.0,
+          "total": 7620.0
+        },
+        {
+          "section": "علوي",
+          "item": "المطبخ",
+          "unit": "متر",
+          "qty": 15.0,
+          "unit_price": 550.0,
+          "total": 8250.0
+        },
+        {
+          "section": "علوي",
+          "item": "الحمام الأول",
+          "unit": "متر",
+          "qty": 2.55,
+          "unit_price": 550.0,
+          "total": 1402.5
+        },
+        {
+          "section": "علوي",
+          "item": "الحمام الثاني",
+          "unit": "متر",
+          "qty": 5.52,
+          "unit_price": 550.0,
+          "total": 3036.0
+        },
+        {
+          "section": "علوي",
+          "item": "الطرقة",
+          "unit": "متر",
+          "qty": 1.57,
+          "unit_price": 550.0,
+          "total": 863.5
+        },
+        {
+          "section": "أرضي",
+          "item": "الصالة",
+          "unit": "متر",
+          "qty": 21.3,
+          "unit_price": 200.0,
+          "total": 4260.0
+        },
+        {
+          "section": "أرضي",
+          "item": "المساحة الرئيسية",
+          "unit": "متر",
+          "qty": 26.0,
+          "unit_price": 450.0,
+          "total": 11700.0
+        },
+        {
+          "section": "أرضي",
+          "item": "المدخل",
+          "unit": "متر",
+          "qty": 12.7,
+          "unit_price": 340.0,
+          "total": 4318.0
+        },
+        {
+          "section": "أرضي",
+          "item": "تكملة المدخل",
+          "unit": "متر",
+          "qty": 1.4,
+          "unit_price": 450.0,
+          "total": 630.0
+        },
+        {
+          "section": "أرضي",
+          "item": "الطرفة",
+          "unit": "متر",
+          "qty": 1.53,
+          "unit_price": 450.0,
+          "total": 688.5
+        },
+        {
+          "section": "إكسسوار",
+          "item": "ماجنتيك تراك",
+          "unit": "عود",
+          "qty": 8.0,
+          "unit_price": 600.0,
+          "total": 4800.0
+        },
+        {
+          "section": "إكسسوار",
+          "item": "ليد",
+          "unit": "متر",
+          "qty": 6.0,
+          "unit_price": 100.0,
+          "total": 600.0
+        }
+      ],
+      "purchases": [
+        {
+          "desc": "شراء ماجنتيك تراك + ليد",
+          "amount": 8200.0,
+          "date": "26/11"
+        },
+        {
+          "desc": "الشفاط",
+          "amount": 11400.0,
+          "date": "26/11"
+        },
+        {
+          "desc": "خشب CNC",
+          "amount": 4700.0,
+          "date": "26/11"
+        }
+      ],
+      "payments": [
+        {
+          "desc": "دفعة مقدمة على حساب الأعمال",
+          "amount": 85000.0,
+          "date": "قبل 26/11",
+          "ref": null
+        },
+        {
+          "desc": "سداد باقي الحساب",
+          "amount": 2266.0,
+          "date": "29/11",
+          "ref": "TX-20261129-05"
+        }
+      ],
+      "totals": {
+        "works": 62966.0,
+        "purchases": 24300.0,
+        "paid": 87266.0,
+        "due": 0.0
+      }
+    },
+    "03-materials": {
+      "doc_no": "MS-0612-03",
+      "date": "06/12/2026",
+      "client_name": "الدكتور أحمد المليجي",
+      "project": "الدور العلوي والأرضي",
+      "items": [
+        {
+          "item": "ماجنتيك تراك (إكسسوار إضاءة)",
+          "unit": "",
+          "qty": null,
+          "unit_price": null,
+          "total": null
+        },
+        {
+          "item": "ليد (إكسسوار إضاءة)",
+          "unit": "",
+          "qty": null,
+          "unit_price": null,
+          "total": null
+        },
+        {
+          "item": "شفاط",
+          "unit": "",
+          "qty": null,
+          "unit_price": null,
+          "total": null
+        },
+        {
+          "item": "خشب CNC",
+          "unit": "",
+          "qty": null,
+          "unit_price": null,
+          "total": null
+        }
+      ],
+      "supply": [
+        {
+          "desc": "شراء ماجنتيك تراك + ليد",
+          "amount": 8200.0,
+          "date": "26/11"
+        },
+        {
+          "desc": "الشفاط",
+          "amount": 11400.0,
+          "date": "26/11"
+        },
+        {
+          "desc": "خشب CNC",
+          "amount": 4700.0,
+          "date": "26/11"
+        }
+      ],
+      "supply_total": 24300.0,
+      "reconciled": 24300.0,
+      "diff": 0.0
+    },
+    "04-order": {
+      "doc_no": "PO-0612-04",
+      "date": "26/11/2026",
+      "client_name": "الدكتور أحمد المليجي",
+      "project": "الدور العلوي والأرضي",
+      "supplier": "",
+      "items": [
+        {
+          "item": "ماجنتيك تراك (إكسسوار إضاءة)",
+          "unit": "عود",
+          "qty": 8,
+          "supply_date": "26/11"
+        },
+        {
+          "item": "ليد (إكسسوار إضاءة)",
+          "unit": "متر",
+          "qty": 6,
+          "supply_date": "26/11"
+        },
+        {
+          "item": "شفاط",
+          "unit": "عدد",
+          "qty": 1,
+          "supply_date": "26/11"
+        },
+        {
+          "item": "خشب CNC",
+          "unit": "",
+          "qty": null,
+          "supply_date": "26/11"
+        }
+      ],
+      "supply": [
+        {
+          "desc": "شراء ماجنتيك تراك + ليد",
+          "amount": 8200.0,
+          "date": "26/11"
+        },
+        {
+          "desc": "الشفاط",
+          "amount": 11400.0,
+          "date": "26/11"
+        },
+        {
+          "desc": "خشب CNC",
+          "amount": 4700.0,
+          "date": "26/11"
+        }
+      ],
+      "supply_total": 24300.0
+    },
+    "05-work-order": {
+      "doc_no": "WO-0612-05",
+      "date": "06/12/2026",
+      "client_name": "الدكتور أحمد المليجي",
+      "project": "الدور العلوي والأرضي",
+      "responsible": "",
+      "items": [
+        {
+          "section": "علوي",
+          "item": "الصالة – بيت النور (فلات)",
+          "qty": "20.10 متر",
+          "status": "",
+          "implementer": ""
+        },
+        {
+          "section": "علوي",
+          "item": "الفلات",
+          "qty": "23.95 متر",
+          "status": "",
+          "implementer": ""
+        },
+        {
+          "section": "علوي",
+          "item": "الغرفة",
+          "qty": "25.40 متر",
+          "status": "",
+          "implementer": ""
+        },
+        {
+          "section": "علوي",
+          "item": "المطبخ",
+          "qty": "15 متر",
+          "status": "",
+          "implementer": ""
+        },
+        {
+          "section": "علوي",
+          "item": "الحمام الأول",
+          "qty": "2.55 متر",
+          "status": "",
+          "implementer": ""
+        },
+        {
+          "section": "علوي",
+          "item": "الحمام الثاني",
+          "qty": "5.52 متر",
+          "status": "",
+          "implementer": ""
+        },
+        {
+          "section": "علوي",
+          "item": "الطرقة",
+          "qty": "1.57 متر",
+          "status": "",
+          "implementer": ""
+        },
+        {
+          "section": "أرضي",
+          "item": "الصالة",
+          "qty": "21.30 متر",
+          "status": "",
+          "implementer": ""
+        },
+        {
+          "section": "أرضي",
+          "item": "المساحة الرئيسية",
+          "qty": "26 متر",
+          "status": "",
+          "implementer": ""
+        },
+        {
+          "section": "أرضي",
+          "item": "المدخل",
+          "qty": "12.70 متر",
+          "status": "",
+          "implementer": ""
+        },
+        {
+          "section": "أرضي",
+          "item": "تكملة المدخل",
+          "qty": "1.40 متر",
+          "status": "",
+          "implementer": ""
+        },
+        {
+          "section": "أرضي",
+          "item": "الطرفة",
+          "qty": "1.53 متر",
+          "status": "",
+          "implementer": ""
+        },
+        {
+          "section": "إكسسوار",
+          "item": "ماجنتيك تراك",
+          "qty": "8 أعواد",
+          "status": "",
+          "implementer": ""
+        },
+        {
+          "section": "إكسسوار",
+          "item": "ليد",
+          "qty": "6 متر",
+          "status": "",
+          "implementer": ""
+        }
+      ]
+    },
+    "06-expense": {
+      "doc_no": "EX-0612-06",
+      "date": "26/11/2026",
+      "client_name": "الدكتور أحمد المليجي",
+      "project": "الدور العلوي والأرضي",
+      "rows": [
+        {
+          "date": "26/11",
+          "desc": "شراء ماجنتيك تراك + ليد",
+          "amount": 8200.0,
+          "note": "شراء خامات — مسجل بكشف 26/11"
+        },
+        {
+          "date": "26/11",
+          "desc": "الشفاط",
+          "amount": 11400.0,
+          "note": "شراء خامات — مسجل بكشف 26/11"
+        },
+        {
+          "date": "26/11",
+          "desc": "خشب CNC",
+          "amount": 4700.0,
+          "note": "شراء خامات — مسجل بكشف 26/11"
+        }
+      ],
+      "total": 24300.0
+    },
+    "07-receipt": {
+      "doc_no": "RV-0612-07",
+      "date": "قبل 26/11",
+      "client_name": "الدكتور أحمد المليجي",
+      "project": "الدور العلوي والأرضي",
+      "amount": 85000.0,
+      "vouchers": [
+        {
+          "date": "قبل 26/11",
+          "desc": "دفعة مقدمة على حساب الأعمال",
+          "amount": 85000.0,
+          "ref": null
+        },
+        {
+          "date": "29/11",
+          "desc": "سداد باقي الحساب",
+          "amount": 2266.0,
+          "ref": "TX-20261129-05"
+        }
+      ],
+      "total": 87266.0
+    },
+    "08-project-log": {
+      "doc_no": "PR-0612-08",
+      "date": "06/12/2026",
+      "client_name": "الدكتور أحمد المليجي",
+      "project": "الدور العلوي والأرضي",
+      "start_date": "16/06/2026",
+      "target_date": "01/10/2026",
+      "items": [
+        {
+          "section": "علوي",
+          "item": "الصالة – بيت النور (فلات)",
+          "qty": "20.10 متر",
+          "status": "",
+          "date": "",
+          "responsible": ""
+        },
+        {
+          "section": "علوي",
+          "item": "الفلات",
+          "qty": "23.95 متر",
+          "status": "",
+          "date": "",
+          "responsible": ""
+        },
+        {
+          "section": "علوي",
+          "item": "الغرفة",
+          "qty": "25.40 متر",
+          "status": "",
+          "date": "",
+          "responsible": ""
+        },
+        {
+          "section": "علوي",
+          "item": "المطبخ",
+          "qty": "15 متر",
+          "status": "",
+          "date": "",
+          "responsible": ""
+        },
+        {
+          "section": "علوي",
+          "item": "الحمام الأول",
+          "qty": "2.55 متر",
+          "status": "",
+          "date": "",
+          "responsible": ""
+        },
+        {
+          "section": "علوي",
+          "item": "الحمام الثاني",
+          "qty": "5.52 متر",
+          "status": "",
+          "date": "",
+          "responsible": ""
+        },
+        {
+          "section": "علوي",
+          "item": "الطرقة",
+          "qty": "1.57 متر",
+          "status": "",
+          "date": "",
+          "responsible": ""
+        },
+        {
+          "section": "أرضي",
+          "item": "الصالة",
+          "qty": "21.30 متر",
+          "status": "",
+          "date": "",
+          "responsible": ""
+        },
+        {
+          "section": "أرضي",
+          "item": "المساحة الرئيسية",
+          "qty": "26 متر",
+          "status": "",
+          "date": "",
+          "responsible": ""
+        },
+        {
+          "section": "أرضي",
+          "item": "المدخل",
+          "qty": "12.70 متر",
+          "status": "",
+          "date": "",
+          "responsible": ""
+        },
+        {
+          "section": "أرضي",
+          "item": "تكملة المدخل",
+          "qty": "1.40 متر",
+          "status": "",
+          "date": "",
+          "responsible": ""
+        },
+        {
+          "section": "أرضي",
+          "item": "الطرفة",
+          "qty": "1.53 متر",
+          "status": "",
+          "date": "",
+          "responsible": ""
+        },
+        {
+          "section": "إكسسوار",
+          "item": "ماجنتيك تراك",
+          "qty": "8 أعواد",
+          "status": "",
+          "date": "",
+          "responsible": ""
+        },
+        {
+          "section": "إكسسوار",
+          "item": "ليد",
+          "qty": "6 متر",
+          "status": "",
+          "date": "",
+          "responsible": ""
+        }
+      ],
+      "totals": {
+        "works": 62966.0,
+        "purchases": 24300.0,
+        "paid": 87266.0,
+        "due": 0.0
+      }
+    },
+    "09-worker-log": {
+      "doc_no": "WR-0612-09",
+      "date": "06/12/2026",
+      "worker_name": "مصطفى خالد",
+      "trade": "فني",
+      "daily_rate": 500,
+      "period": "من 24/11 إلى 16/12",
+      "phone": "",
+      "movements": [
+        {
+          "date": "24/11",
+          "desc": "رصيد سابق — كشف 24/11 · OP-20261124-01",
+          "project": "",
+          "earned": 800,
+          "paid": null,
+          "status": "خارج المعاملات"
+        },
+        {
+          "date": "29/11",
+          "desc": "يومية فني — حضر · TX-20261129-01",
+          "project": "",
+          "earned": 500,
+          "paid": null,
+          "status": "مؤكد"
+        },
+        {
+          "date": "29/11",
+          "desc": "دفعة على حساب اليومية · TX-20261129-03",
+          "project": "",
+          "earned": null,
+          "paid": 100,
+          "status": "مؤكد"
+        },
+        {
+          "date": "29/11",
+          "desc": "دفعة · TX-20261129-04",
+          "project": "",
+          "earned": null,
+          "paid": 500,
+          "status": "مؤكد"
+        },
+        {
+          "date": "30/11",
+          "desc": "يومية فني — حضر · TX-20261130-01",
+          "project": "",
+          "earned": 500,
+          "paid": null,
+          "status": "مؤكد"
+        },
+        {
+          "date": "08/12",
+          "desc": "دفعة (يوم الحادثة) · TX-20261208-01",
+          "project": "",
+          "earned": null,
+          "paid": 500,
+          "status": "مؤكد"
+        },
+        {
+          "date": "15/12",
+          "desc": "يومية فني — حضر · TX-20261215-01",
+          "project": "",
+          "earned": 500,
+          "paid": null,
+          "status": "مؤكد"
+        },
+        {
+          "date": "16/12",
+          "desc": "دفعة · TX-20261216-01",
+          "project": "",
+          "earned": null,
+          "paid": 1000,
+          "status": "مؤكد"
+        }
+      ],
+      "attendance": [
+        {
+          "date": "29/11",
+          "status": "حاضر (يوم كامل)",
+          "source": "AT-20261129-01"
+        },
+        {
+          "date": "30/11",
+          "status": "حاضر (يوم كامل)",
+          "source": "AT-20261130-01"
+        },
+        {
+          "date": "01/12",
+          "status": "لا شغل",
+          "source": "فونيس 45658697"
+        },
+        {
+          "date": "04/12",
+          "status": "لا شغل",
+          "source": "فونيس 57465995"
+        },
+        {
+          "date": "5–14 ديسمبر",
+          "status": "لا حضور مسجل",
+          "source": "الدفتر"
+        },
+        {
+          "date": "15/12",
+          "status": "حاضر (يوم كامل)",
+          "source": "AT-20261215-01"
+        }
+      ],
+      "balance": {
+        "opening": 800,
+        "earned": 1500,
+        "adjust": 0,
+        "due": 2300,
+        "paid": 2100,
+        "final": 200
+      }
+    }
+  }
+}
